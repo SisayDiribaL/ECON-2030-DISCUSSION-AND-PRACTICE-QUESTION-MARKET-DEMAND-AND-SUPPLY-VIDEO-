@@ -19,7 +19,16 @@ h2{margin:4px 0 12px;font-size:1.55rem;color:var(--navy)}h3{color:var(--navy);ma
 .video-shell{background:#0b1726;border-radius:14px;overflow:hidden;color:white}
 .video-stage{min-height:280px;display:grid;place-items:center;text-align:center;padding:30px;background:radial-gradient(circle at 50% 35%,#315b82,#10233b 70%)}
 .video-stage strong{display:block;font-size:1.4rem}.video-stage p{max-width:580px;color:#d9e5f2}
-.video-placeholder{border:1px dashed #9cb8d5;border-radius:12px;padding:22px;max-width:700px}
+.<div class="video-shell">
+  <video
+    controls
+    playsinline
+    preload="metadata"
+    style="width:100%;display:block;aspect-ratio:16/9;background:#102b50;">
+    <source src="media/episode-01.mp4" type="video/mp4">
+    Your browser does not support video playback.
+  </video>
+</div>
 .video-controls{display:flex;gap:12px;align-items:center;padding:10px 14px;background:#081321;color:#e9f1fa;font-size:.9rem}
 .video-controls input{flex:1}.note{background:#fff8e5;border-left:4px solid var(--gold);padding:12px 14px;border-radius:8px;color:#604b15}
 .dialogue{display:grid;gap:10px}.line{padding:12px 14px;border-radius:12px;background:#f2f6fb}.line .speaker{font-weight:800;color:var(--blue);display:block}
