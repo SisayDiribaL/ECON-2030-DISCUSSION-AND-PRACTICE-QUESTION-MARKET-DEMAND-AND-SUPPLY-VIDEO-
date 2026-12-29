@@ -53,8 +53,21 @@ footer{text-align:center;padding:26px;color:var(--muted);font-size:.85rem}
 <div class="wrap"><aside><h3>Learning journey</h3><div id="lessonNav"></div><hr style="border:0;border-top:1px solid var(--line);margin:16px 0">
 <div class="stat"><b id="scoreSide">0 / 100</b><span class="small">Questions correct</span></div><div class="stat" style="margin-top:8px"><b id="progressSide">0%</b><span class="small">Assessment completed</span></div></aside>
 <main>
-<section class="panel"><div class="kicker">Welcome</div><h2>Study with Tyler and Kaire</h2><div class="video-shell"><div class="video-stage" id="videoStage"><div class="video-placeholder"><strong>Tyler &amp; Kaire — Episode 1</strong><p>The video area is ready for the realistic AI-generated conversation. Add the finished MP4 file as <code>media/episode-01.mp4</code> and it will appear here.</p></div></div><div class="video-controls"><span>▶</span><span>Video placeholder</span><input type="range" min="0" max="100" value="0" disabled><span>CC</span></div></div>
-<div class="note" style="margin-top:14px"><b>Production note:</b> This release contains the working learning interface. The photorealistic talking-person footage has not yet been generated; no still image is presented as a finished video.</div></section>
+<section class="panel">
+  <div class="kicker">Welcome</div>
+  <h2>Study with Tyler and Kaire</h2>
+
+  <div class="video-shell">
+    <video
+      controls
+      playsinline
+      preload="metadata"
+      style="width:100%;display:block;aspect-ratio:16/9;background:#102b50;">
+      <source src="media/episode-01.mp4" type="video/mp4">
+      Your browser does not support video playback.
+    </video>
+  </div>
+</section>
 <section class="panel" id="lessonPanel"><div class="kicker">Lesson 1</div><h2>Introduction: What are demand and supply?</h2><p>Demand and supply describe the buying plans of consumers and the selling plans of producers. Their interaction helps explain market prices and quantities.</p><div class="dialogue" id="dialogue"></div><div class="controls"><button id="speakBtn">Read conversation aloud</button><button class="secondary" id="stopSpeak">Stop narration</button></div></section>
 <section class="panel"><div class="kicker">Explore the model</div><h2>Interactive demand and supply graph</h2><p>Change demand or supply and observe how the curves and market equilibrium respond. The graph is a teaching illustration, not empirical market data.</p><div class="graphbox"><canvas id="marketGraph" width="900" height="440" aria-label="Interactive supply and demand graph"></canvas><div class="controls"><label>Demand shift <input id="dShift" type="range" min="-80" max="80" value="0"></label><span id="dLabel">0</span><label>Supply shift <input id="sShift" type="range" min="-80" max="80" value="0"></label><span id="sLabel">0</span><button class="secondary" id="resetGraph">Reset graph</button></div><p class="small" id="graphExplain">Start at the initial equilibrium. Move either slider to shift its curve.</p></div></section>
 <section class="panel" id="quizPanel"><div class="kicker">Knowledge check</div><div class="quizhead"><h2>100 Interactive Questions</h2><span id="qCounter" class="small">Question 1 of 100</span></div><div class="progress"><span id="qProgress"></span></div><div id="questionArea"></div><div class="controls"><button class="secondary" id="prevQ">Previous</button><button id="submitQ">Submit answer</button><button class="secondary" id="nextQ">Next question</button></div><div id="quizFeedback" aria-live="polite"></div></section>
